@@ -1,0 +1,11 @@
+{
+  "name": "wisp-fly",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@mercuryworkshop/wisp-js": "^0.4.0"
+  }
+}
